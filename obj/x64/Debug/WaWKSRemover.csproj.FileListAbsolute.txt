@@ -1,0 +1,10 @@
+C:\Users\rafae\source\repos\WaWKSRemover\WaWKSRemover\obj\x64\Debug\WaWKSRemover.csproj.AssemblyReference.cache
+C:\Users\rafae\source\repos\WaWKSRemover\WaWKSRemover\obj\x64\Debug\WaWKSRemover.Properties.Resources.resources
+C:\Users\rafae\source\repos\WaWKSRemover\WaWKSRemover\obj\x64\Debug\WaWKSRemover.csproj.GenerateResource.cache
+C:\Users\rafae\source\repos\WaWKSRemover\WaWKSRemover\obj\x64\Debug\WaWKSRemover.csproj.CoreCompileInputs.cache
+C:\Users\rafae\source\repos\WaWKSRemover\WaWKSRemover\bin\x64\Debug\WaWKSRemover.exe.config
+C:\Users\rafae\source\repos\WaWKSRemover\WaWKSRemover\bin\x64\Debug\WaWKSRemover.exe
+C:\Users\rafae\source\repos\WaWKSRemover\WaWKSRemover\bin\x64\Debug\WaWKSRemover.pdb
+C:\Users\rafae\source\repos\WaWKSRemover\WaWKSRemover\obj\x64\Debug\WaWKSRemover.Form1.resources
+C:\Users\rafae\source\repos\WaWKSRemover\WaWKSRemover\obj\x64\Debug\WaWKSRemover.exe
+C:\Users\rafae\source\repos\WaWKSRemover\WaWKSRemover\obj\x64\Debug\WaWKSRemover.pdb
